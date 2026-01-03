@@ -1,0 +1,503 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\vixct\\OneDrive\\\u00C1rea de Trabalho\\Estudos\\Programa\u00E7\u00E3o\\Trampos T.I - Pessoal\\GerenciadorFinanceiro\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{176E16A2-77B6-4EC0-8DE8-01119E569EE2}|GerenciadorFinanceiro\\GerenciadorFinanceiro.csproj|c:\\users\\vixct\\onedrive\\\u00E1rea de trabalho\\estudos\\programa\u00E7\u00E3o\\trampos t.i - pessoal\\gerenciadorfinanceiro\\gerenciadorfinanceiro\\views\\relatoriosform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{176E16A2-77B6-4EC0-8DE8-01119E569EE2}|GerenciadorFinanceiro\\GerenciadorFinanceiro.csproj|solutionrelative:gerenciadorfinanceiro\\views\\relatoriosform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{176E16A2-77B6-4EC0-8DE8-01119E569EE2}|GerenciadorFinanceiro\\GerenciadorFinanceiro.csproj|C:\\Users\\vixct\\OneDrive\\\u00C1rea de Trabalho\\Estudos\\Programa\u00E7\u00E3o\\Trampos T.I - Pessoal\\GerenciadorFinanceiro\\gerenciadorfinanceiro\\controllers\\gerenciador.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{176E16A2-77B6-4EC0-8DE8-01119E569EE2}|GerenciadorFinanceiro\\GerenciadorFinanceiro.csproj|solutionrelative:gerenciadorfinanceiro\\controllers\\gerenciador.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{176E16A2-77B6-4EC0-8DE8-01119E569EE2}|GerenciadorFinanceiro\\GerenciadorFinanceiro.csproj|C:\\Users\\vixct\\OneDrive\\\u00C1rea de Trabalho\\Estudos\\Programa\u00E7\u00E3o\\Trampos T.I - Pessoal\\GerenciadorFinanceiro\\gerenciadorfinanceiro\\controllers\\database\\connection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{176E16A2-77B6-4EC0-8DE8-01119E569EE2}|GerenciadorFinanceiro\\GerenciadorFinanceiro.csproj|solutionrelative:gerenciadorfinanceiro\\controllers\\database\\connection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{176E16A2-77B6-4EC0-8DE8-01119E569EE2}|GerenciadorFinanceiro\\GerenciadorFinanceiro.csproj|C:\\Users\\vixct\\OneDrive\\\u00C1rea de Trabalho\\Estudos\\Programa\u00E7\u00E3o\\Trampos T.I - Pessoal\\GerenciadorFinanceiro\\gerenciadorfinanceiro\\model\\periodosdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{176E16A2-77B6-4EC0-8DE8-01119E569EE2}|GerenciadorFinanceiro\\GerenciadorFinanceiro.csproj|solutionrelative:gerenciadorfinanceiro\\model\\periodosdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{176E16A2-77B6-4EC0-8DE8-01119E569EE2}|GerenciadorFinanceiro\\GerenciadorFinanceiro.csproj|C:\\Users\\vixct\\OneDrive\\\u00C1rea de Trabalho\\Estudos\\Programa\u00E7\u00E3o\\Trampos T.I - Pessoal\\GerenciadorFinanceiro\\gerenciadorfinanceiro\\model\\categoriasdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{176E16A2-77B6-4EC0-8DE8-01119E569EE2}|GerenciadorFinanceiro\\GerenciadorFinanceiro.csproj|solutionrelative:gerenciadorfinanceiro\\model\\categoriasdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{176E16A2-77B6-4EC0-8DE8-01119E569EE2}|GerenciadorFinanceiro\\GerenciadorFinanceiro.csproj|C:\\Users\\vixct\\OneDrive\\\u00C1rea de Trabalho\\Estudos\\Programa\u00E7\u00E3o\\Trampos T.I - Pessoal\\GerenciadorFinanceiro\\gerenciadorfinanceiro\\model\\relatoriodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{176E16A2-77B6-4EC0-8DE8-01119E569EE2}|GerenciadorFinanceiro\\GerenciadorFinanceiro.csproj|solutionrelative:gerenciadorfinanceiro\\model\\relatoriodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{176E16A2-77B6-4EC0-8DE8-01119E569EE2}|GerenciadorFinanceiro\\GerenciadorFinanceiro.csproj|C:\\Users\\vixct\\OneDrive\\\u00C1rea de Trabalho\\Estudos\\Programa\u00E7\u00E3o\\Trampos T.I - Pessoal\\GerenciadorFinanceiro\\gerenciadorfinanceiro\\views\\cadastroreceitadespesa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{176E16A2-77B6-4EC0-8DE8-01119E569EE2}|GerenciadorFinanceiro\\GerenciadorFinanceiro.csproj|solutionrelative:gerenciadorfinanceiro\\views\\cadastroreceitadespesa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{176E16A2-77B6-4EC0-8DE8-01119E569EE2}|GerenciadorFinanceiro\\GerenciadorFinanceiro.csproj|C:\\Users\\vixct\\OneDrive\\\u00C1rea de Trabalho\\Estudos\\Programa\u00E7\u00E3o\\Trampos T.I - Pessoal\\GerenciadorFinanceiro\\gerenciadorfinanceiro\\views\\relatoriosform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{176E16A2-77B6-4EC0-8DE8-01119E569EE2}|GerenciadorFinanceiro\\GerenciadorFinanceiro.csproj|solutionrelative:gerenciadorfinanceiro\\views\\relatoriosform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{176E16A2-77B6-4EC0-8DE8-01119E569EE2}|GerenciadorFinanceiro\\GerenciadorFinanceiro.csproj|C:\\Users\\vixct\\OneDrive\\\u00C1rea de Trabalho\\Estudos\\Programa\u00E7\u00E3o\\Trampos T.I - Pessoal\\GerenciadorFinanceiro\\gerenciadorfinanceiro\\views\\frmmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{176E16A2-77B6-4EC0-8DE8-01119E569EE2}|GerenciadorFinanceiro\\GerenciadorFinanceiro.csproj|solutionrelative:gerenciadorfinanceiro\\views\\frmmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{176E16A2-77B6-4EC0-8DE8-01119E569EE2}|GerenciadorFinanceiro\\GerenciadorFinanceiro.csproj|C:\\Users\\vixct\\OneDrive\\\u00C1rea de Trabalho\\Estudos\\Programa\u00E7\u00E3o\\Trampos T.I - Pessoal\\GerenciadorFinanceiro\\gerenciadorfinanceiro\\views\\dashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{176E16A2-77B6-4EC0-8DE8-01119E569EE2}|GerenciadorFinanceiro\\GerenciadorFinanceiro.csproj|solutionrelative:gerenciadorfinanceiro\\views\\dashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{176E16A2-77B6-4EC0-8DE8-01119E569EE2}|GerenciadorFinanceiro\\GerenciadorFinanceiro.csproj|C:\\Users\\vixct\\OneDrive\\\u00C1rea de Trabalho\\Estudos\\Programa\u00E7\u00E3o\\Trampos T.I - Pessoal\\GerenciadorFinanceiro\\gerenciadorfinanceiro\\views\\cadastrocategoria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{176E16A2-77B6-4EC0-8DE8-01119E569EE2}|GerenciadorFinanceiro\\GerenciadorFinanceiro.csproj|solutionrelative:gerenciadorfinanceiro\\views\\cadastrocategoria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{176E16A2-77B6-4EC0-8DE8-01119E569EE2}|GerenciadorFinanceiro\\GerenciadorFinanceiro.csproj|C:\\Users\\vixct\\OneDrive\\\u00C1rea de Trabalho\\Estudos\\Programa\u00E7\u00E3o\\Trampos T.I - Pessoal\\GerenciadorFinanceiro\\gerenciadorfinanceiro\\views\\configform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{176E16A2-77B6-4EC0-8DE8-01119E569EE2}|GerenciadorFinanceiro\\GerenciadorFinanceiro.csproj|solutionrelative:gerenciadorfinanceiro\\views\\configform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\vixct\\OneDrive\\\u00C1rea de Trabalho\\Estudos\\Programa\u00E7\u00E3o\\Trampos T.I - Pessoal\\GerenciadorFinanceiro\\GerenciadorFinanceiro\\DataBase\\Gerenciador.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:GerenciadorFinanceiro\\DataBase\\Gerenciador.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{176E16A2-77B6-4EC0-8DE8-01119E569EE2}|GerenciadorFinanceiro\\GerenciadorFinanceiro.csproj|C:\\Users\\vixct\\OneDrive\\\u00C1rea de Trabalho\\Estudos\\Programa\u00E7\u00E3o\\Trampos T.I - Pessoal\\GerenciadorFinanceiro\\gerenciadorfinanceiro\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{176E16A2-77B6-4EC0-8DE8-01119E569EE2}|GerenciadorFinanceiro\\GerenciadorFinanceiro.csproj|solutionrelative:gerenciadorfinanceiro\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\vixct\\OneDrive\\\u00C1rea de Trabalho\\Estudos\\Programa\u00E7\u00E3o\\Trampos T.I - Pessoal\\GerenciadorFinanceiro\\GerenciadorFinanceiro\\Forms\\CadastroReceitaDespesa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:GerenciadorFinanceiro\\Forms\\CadastroReceitaDespesa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\vixct\\OneDrive\\\u00C1rea de Trabalho\\Estudos\\Programa\u00E7\u00E3o\\Trampos T.I - Pessoal\\GerenciadorFinanceiro\\GerenciadorFinanceiro\\DTOS\\ValoresCadastradosDTO.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:GerenciadorFinanceiro\\DTOS\\ValoresCadastradosDTO.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\vixct\\OneDrive\\\u00C1rea de Trabalho\\Estudos\\Programa\u00E7\u00E3o\\Trampos T.I - Pessoal\\GerenciadorFinanceiro\\GerenciadorFinanceiro\\DTOS\\CategoriasDTO.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:GerenciadorFinanceiro\\DTOS\\CategoriasDTO.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\vixct\\OneDrive\\\u00C1rea de Trabalho\\Estudos\\Programa\u00E7\u00E3o\\Trampos T.I - Pessoal\\GerenciadorFinanceiro\\GerenciadorFinanceiro\\DTOS\\PeriodosDTO.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:GerenciadorFinanceiro\\DTOS\\PeriodosDTO.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\vixct\\OneDrive\\\u00C1rea de Trabalho\\Estudos\\Programa\u00E7\u00E3o\\Trampos T.I - Pessoal\\GerenciadorFinanceiro\\GerenciadorFinanceiro\\DTOS\\RelatorioDTO.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:GerenciadorFinanceiro\\DTOS\\RelatorioDTO.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\vixct\\OneDrive\\\u00C1rea de Trabalho\\Estudos\\Programa\u00E7\u00E3o\\Trampos T.I - Pessoal\\GerenciadorFinanceiro\\GerenciadorFinanceiro\\Forms\\Dashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:GerenciadorFinanceiro\\Forms\\Dashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\vixct\\OneDrive\\\u00C1rea de Trabalho\\Estudos\\Programa\u00E7\u00E3o\\Trampos T.I - Pessoal\\GerenciadorFinanceiro\\GerenciadorFinanceiro\\Forms\\CadastroReceitaDespesa.Designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:GerenciadorFinanceiro\\Forms\\CadastroReceitaDespesa.Designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\vixct\\OneDrive\\\u00C1rea de Trabalho\\Estudos\\Programa\u00E7\u00E3o\\Trampos T.I - Pessoal\\GerenciadorFinanceiro\\GerenciadorFinanceiro\\Forms\\Dashboard.Designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:GerenciadorFinanceiro\\Forms\\Dashboard.Designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\vixct\\OneDrive\\\u00C1rea de Trabalho\\Estudos\\Programa\u00E7\u00E3o\\Trampos T.I - Pessoal\\GerenciadorFinanceiro\\gerenciadorfinanceiro\\forms\\dashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:gerenciadorfinanceiro\\forms\\dashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\vixct\\OneDrive\\\u00C1rea de Trabalho\\Estudos\\Programa\u00E7\u00E3o\\Trampos T.I - Pessoal\\GerenciadorFinanceiro\\GerenciadorFinanceiro\\Forms\\FrmMain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:GerenciadorFinanceiro\\Forms\\FrmMain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\vixct\\OneDrive\\\u00C1rea de Trabalho\\Estudos\\Programa\u00E7\u00E3o\\Trampos T.I - Pessoal\\GerenciadorFinanceiro\\GerenciadorFinanceiro\\Forms\\ConfigForm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:GerenciadorFinanceiro\\Forms\\ConfigForm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\vixct\\OneDrive\\\u00C1rea de Trabalho\\Estudos\\Programa\u00E7\u00E3o\\Trampos T.I - Pessoal\\GerenciadorFinanceiro\\gerenciadorfinanceiro\\forms\\configform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:gerenciadorfinanceiro\\forms\\configform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\vixct\\OneDrive\\\u00C1rea de Trabalho\\Estudos\\Programa\u00E7\u00E3o\\Trampos T.I - Pessoal\\GerenciadorFinanceiro\\GerenciadorFinanceiro\\Forms\\CadastroCategoria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:GerenciadorFinanceiro\\Forms\\CadastroCategoria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\vixct\\OneDrive\\\u00C1rea de Trabalho\\Estudos\\Programa\u00E7\u00E3o\\Trampos T.I - Pessoal\\GerenciadorFinanceiro\\gerenciadorfinanceiro\\forms\\cadastrocategoria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:gerenciadorfinanceiro\\forms\\cadastrocategoria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\vixct\\OneDrive\\\u00C1rea de Trabalho\\Estudos\\Programa\u00E7\u00E3o\\Trampos T.I - Pessoal\\GerenciadorFinanceiro\\GerenciadorFinanceiro\\Forms\\RelatoriosForm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:GerenciadorFinanceiro\\Forms\\RelatoriosForm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\vixct\\OneDrive\\\u00C1rea de Trabalho\\Estudos\\Programa\u00E7\u00E3o\\Trampos T.I - Pessoal\\GerenciadorFinanceiro\\GerenciadorFinanceiro\\Forms\\CadastroCategoria.Designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:GerenciadorFinanceiro\\Forms\\CadastroCategoria.Designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\vixct\\OneDrive\\\u00C1rea de Trabalho\\Estudos\\Programa\u00E7\u00E3o\\Trampos T.I - Pessoal\\GerenciadorFinanceiro\\GerenciadorFinanceiro\\DataBase\\References\\Connection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:GerenciadorFinanceiro\\DataBase\\References\\Connection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Connection.cs",
+              "DocumentMoniker": "C:\\Users\\vixct\\OneDrive\\\u00C1rea de Trabalho\\Estudos\\Programa\u00E7\u00E3o\\Trampos T.I - Pessoal\\GerenciadorFinanceiro\\GerenciadorFinanceiro\\Controllers\\DataBase\\Connection.cs",
+              "RelativeDocumentMoniker": "GerenciadorFinanceiro\\Controllers\\DataBase\\Connection.cs",
+              "ToolTip": "C:\\Users\\vixct\\OneDrive\\\u00C1rea de Trabalho\\Estudos\\Programa\u00E7\u00E3o\\Trampos T.I - Pessoal\\GerenciadorFinanceiro\\GerenciadorFinanceiro\\Controllers\\DataBase\\Connection.cs",
+              "RelativeToolTip": "GerenciadorFinanceiro\\Controllers\\DataBase\\Connection.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T22:40:46.188Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CategoriasDTO.cs",
+              "DocumentMoniker": "C:\\Users\\vixct\\OneDrive\\\u00C1rea de Trabalho\\Estudos\\Programa\u00E7\u00E3o\\Trampos T.I - Pessoal\\GerenciadorFinanceiro\\GerenciadorFinanceiro\\Model\\CategoriasDTO.cs",
+              "RelativeDocumentMoniker": "GerenciadorFinanceiro\\Model\\CategoriasDTO.cs",
+              "ToolTip": "C:\\Users\\vixct\\OneDrive\\\u00C1rea de Trabalho\\Estudos\\Programa\u00E7\u00E3o\\Trampos T.I - Pessoal\\GerenciadorFinanceiro\\GerenciadorFinanceiro\\Model\\CategoriasDTO.cs",
+              "RelativeToolTip": "GerenciadorFinanceiro\\Model\\CategoriasDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T03:42:49.262Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "RelatorioDTO.cs",
+              "DocumentMoniker": "C:\\Users\\vixct\\OneDrive\\\u00C1rea de Trabalho\\Estudos\\Programa\u00E7\u00E3o\\Trampos T.I - Pessoal\\GerenciadorFinanceiro\\GerenciadorFinanceiro\\Model\\RelatorioDTO.cs",
+              "RelativeDocumentMoniker": "GerenciadorFinanceiro\\Model\\RelatorioDTO.cs",
+              "ToolTip": "C:\\Users\\vixct\\OneDrive\\\u00C1rea de Trabalho\\Estudos\\Programa\u00E7\u00E3o\\Trampos T.I - Pessoal\\GerenciadorFinanceiro\\GerenciadorFinanceiro\\Model\\RelatorioDTO.cs",
+              "RelativeToolTip": "GerenciadorFinanceiro\\Model\\RelatorioDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T03:42:45.82Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "RelatoriosForm.cs",
+              "DocumentMoniker": "C:\\Users\\vixct\\OneDrive\\\u00C1rea de Trabalho\\Estudos\\Programa\u00E7\u00E3o\\Trampos T.I - Pessoal\\GerenciadorFinanceiro\\GerenciadorFinanceiro\\Views\\RelatoriosForm.cs",
+              "RelativeDocumentMoniker": "GerenciadorFinanceiro\\Views\\RelatoriosForm.cs",
+              "ToolTip": "C:\\Users\\vixct\\OneDrive\\\u00C1rea de Trabalho\\Estudos\\Programa\u00E7\u00E3o\\Trampos T.I - Pessoal\\GerenciadorFinanceiro\\GerenciadorFinanceiro\\Views\\RelatoriosForm.cs",
+              "RelativeToolTip": "GerenciadorFinanceiro\\Views\\RelatoriosForm.cs",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAawHQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T03:27:48.546Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "RelatoriosForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\vixct\\OneDrive\\\u00C1rea de Trabalho\\Estudos\\Programa\u00E7\u00E3o\\Trampos T.I - Pessoal\\GerenciadorFinanceiro\\GerenciadorFinanceiro\\Views\\RelatoriosForm.cs",
+              "RelativeDocumentMoniker": "GerenciadorFinanceiro\\Views\\RelatoriosForm.cs",
+              "ToolTip": "C:\\Users\\vixct\\OneDrive\\\u00C1rea de Trabalho\\Estudos\\Programa\u00E7\u00E3o\\Trampos T.I - Pessoal\\GerenciadorFinanceiro\\GerenciadorFinanceiro\\Views\\RelatoriosForm.cs [Design]",
+              "RelativeToolTip": "GerenciadorFinanceiro\\Views\\RelatoriosForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T03:27:46.443Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "PeriodosDTO.cs",
+              "DocumentMoniker": "C:\\Users\\vixct\\OneDrive\\\u00C1rea de Trabalho\\Estudos\\Programa\u00E7\u00E3o\\Trampos T.I - Pessoal\\GerenciadorFinanceiro\\GerenciadorFinanceiro\\Model\\PeriodosDTO.cs",
+              "RelativeDocumentMoniker": "GerenciadorFinanceiro\\Model\\PeriodosDTO.cs",
+              "ToolTip": "C:\\Users\\vixct\\OneDrive\\\u00C1rea de Trabalho\\Estudos\\Programa\u00E7\u00E3o\\Trampos T.I - Pessoal\\GerenciadorFinanceiro\\GerenciadorFinanceiro\\Model\\PeriodosDTO.cs",
+              "RelativeToolTip": "GerenciadorFinanceiro\\Model\\PeriodosDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T23:47:50.909Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Gerenciador.cs",
+              "DocumentMoniker": "C:\\Users\\vixct\\OneDrive\\\u00C1rea de Trabalho\\Estudos\\Programa\u00E7\u00E3o\\Trampos T.I - Pessoal\\GerenciadorFinanceiro\\GerenciadorFinanceiro\\Controllers\\Gerenciador.cs",
+              "RelativeDocumentMoniker": "GerenciadorFinanceiro\\Controllers\\Gerenciador.cs",
+              "ToolTip": "C:\\Users\\vixct\\OneDrive\\\u00C1rea de Trabalho\\Estudos\\Programa\u00E7\u00E3o\\Trampos T.I - Pessoal\\GerenciadorFinanceiro\\GerenciadorFinanceiro\\Controllers\\Gerenciador.cs",
+              "RelativeToolTip": "GerenciadorFinanceiro\\Controllers\\Gerenciador.cs",
+              "ViewState": "AgIAADgAAAAAAAAAAAAIwHsAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T22:40:49.32Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ValoresCadastradosDTO.cs",
+              "DocumentMoniker": "C:\\Users\\vixct\\OneDrive\\\u00C1rea de Trabalho\\Estudos\\Programa\u00E7\u00E3o\\Trampos T.I - Pessoal\\GerenciadorFinanceiro\\GerenciadorFinanceiro\\DTOS\\ValoresCadastradosDTO.cs",
+              "RelativeDocumentMoniker": "GerenciadorFinanceiro\\DTOS\\ValoresCadastradosDTO.cs",
+              "ToolTip": "C:\\Users\\vixct\\OneDrive\\\u00C1rea de Trabalho\\Estudos\\Programa\u00E7\u00E3o\\Trampos T.I - Pessoal\\GerenciadorFinanceiro\\GerenciadorFinanceiro\\DTOS\\ValoresCadastradosDTO.cs",
+              "RelativeToolTip": "GerenciadorFinanceiro\\DTOS\\ValoresCadastradosDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-28T01:12:47.423Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "CadastroReceitaDespesa.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\vixct\\OneDrive\\\u00C1rea de Trabalho\\Estudos\\Programa\u00E7\u00E3o\\Trampos T.I - Pessoal\\GerenciadorFinanceiro\\GerenciadorFinanceiro\\Views\\CadastroReceitaDespesa.cs",
+              "RelativeDocumentMoniker": "GerenciadorFinanceiro\\Views\\CadastroReceitaDespesa.cs",
+              "ToolTip": "C:\\Users\\vixct\\OneDrive\\\u00C1rea de Trabalho\\Estudos\\Programa\u00E7\u00E3o\\Trampos T.I - Pessoal\\GerenciadorFinanceiro\\GerenciadorFinanceiro\\Views\\CadastroReceitaDespesa.cs [Design]",
+              "RelativeToolTip": "GerenciadorFinanceiro\\Views\\CadastroReceitaDespesa.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T22:40:28.316Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "CategoriasDTO.cs",
+              "DocumentMoniker": "C:\\Users\\vixct\\OneDrive\\\u00C1rea de Trabalho\\Estudos\\Programa\u00E7\u00E3o\\Trampos T.I - Pessoal\\GerenciadorFinanceiro\\GerenciadorFinanceiro\\DTOS\\CategoriasDTO.cs",
+              "RelativeDocumentMoniker": "GerenciadorFinanceiro\\DTOS\\CategoriasDTO.cs",
+              "ToolTip": "C:\\Users\\vixct\\OneDrive\\\u00C1rea de Trabalho\\Estudos\\Programa\u00E7\u00E3o\\Trampos T.I - Pessoal\\GerenciadorFinanceiro\\GerenciadorFinanceiro\\DTOS\\CategoriasDTO.cs",
+              "RelativeToolTip": "GerenciadorFinanceiro\\DTOS\\CategoriasDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-16T01:14:37.172Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "CadastroReceitaDespesa.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\vixct\\OneDrive\\\u00C1rea de Trabalho\\Estudos\\Programa\u00E7\u00E3o\\Trampos T.I - Pessoal\\GerenciadorFinanceiro\\GerenciadorFinanceiro\\Forms\\CadastroReceitaDespesa.Designer.cs",
+              "RelativeDocumentMoniker": "GerenciadorFinanceiro\\Forms\\CadastroReceitaDespesa.Designer.cs",
+              "ToolTip": "C:\\Users\\vixct\\OneDrive\\\u00C1rea de Trabalho\\Estudos\\Programa\u00E7\u00E3o\\Trampos T.I - Pessoal\\GerenciadorFinanceiro\\GerenciadorFinanceiro\\Forms\\CadastroReceitaDespesa.Designer.cs",
+              "RelativeToolTip": "GerenciadorFinanceiro\\Forms\\CadastroReceitaDespesa.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFgBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-30T02:33:39.873Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Dashboard.cs",
+              "DocumentMoniker": "C:\\Users\\vixct\\OneDrive\\\u00C1rea de Trabalho\\Estudos\\Programa\u00E7\u00E3o\\Trampos T.I - Pessoal\\GerenciadorFinanceiro\\GerenciadorFinanceiro\\Forms\\Dashboard.cs",
+              "RelativeDocumentMoniker": "GerenciadorFinanceiro\\Forms\\Dashboard.cs",
+              "ToolTip": "C:\\Users\\vixct\\OneDrive\\\u00C1rea de Trabalho\\Estudos\\Programa\u00E7\u00E3o\\Trampos T.I - Pessoal\\GerenciadorFinanceiro\\GerenciadorFinanceiro\\Forms\\Dashboard.cs",
+              "RelativeToolTip": "GerenciadorFinanceiro\\Forms\\Dashboard.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-31T18:03:31.585Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "RelatorioDTO.cs",
+              "DocumentMoniker": "C:\\Users\\vixct\\OneDrive\\\u00C1rea de Trabalho\\Estudos\\Programa\u00E7\u00E3o\\Trampos T.I - Pessoal\\GerenciadorFinanceiro\\GerenciadorFinanceiro\\DTOS\\RelatorioDTO.cs",
+              "RelativeDocumentMoniker": "GerenciadorFinanceiro\\DTOS\\RelatorioDTO.cs",
+              "ToolTip": "C:\\Users\\vixct\\OneDrive\\\u00C1rea de Trabalho\\Estudos\\Programa\u00E7\u00E3o\\Trampos T.I - Pessoal\\GerenciadorFinanceiro\\GerenciadorFinanceiro\\DTOS\\RelatorioDTO.cs",
+              "RelativeToolTip": "GerenciadorFinanceiro\\DTOS\\RelatorioDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-30T22:24:12.472Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "PeriodosDTO.cs",
+              "DocumentMoniker": "C:\\Users\\vixct\\OneDrive\\\u00C1rea de Trabalho\\Estudos\\Programa\u00E7\u00E3o\\Trampos T.I - Pessoal\\GerenciadorFinanceiro\\GerenciadorFinanceiro\\DTOS\\PeriodosDTO.cs",
+              "RelativeDocumentMoniker": "GerenciadorFinanceiro\\DTOS\\PeriodosDTO.cs",
+              "ToolTip": "C:\\Users\\vixct\\OneDrive\\\u00C1rea de Trabalho\\Estudos\\Programa\u00E7\u00E3o\\Trampos T.I - Pessoal\\GerenciadorFinanceiro\\GerenciadorFinanceiro\\DTOS\\PeriodosDTO.cs",
+              "RelativeToolTip": "GerenciadorFinanceiro\\DTOS\\PeriodosDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-31T16:35:31.291Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Gerenciador.cs",
+              "DocumentMoniker": "C:\\Users\\vixct\\OneDrive\\\u00C1rea de Trabalho\\Estudos\\Programa\u00E7\u00E3o\\Trampos T.I - Pessoal\\GerenciadorFinanceiro\\GerenciadorFinanceiro\\DataBase\\Gerenciador.cs",
+              "RelativeDocumentMoniker": "GerenciadorFinanceiro\\DataBase\\Gerenciador.cs",
+              "ToolTip": "C:\\Users\\vixct\\OneDrive\\\u00C1rea de Trabalho\\Estudos\\Programa\u00E7\u00E3o\\Trampos T.I - Pessoal\\GerenciadorFinanceiro\\GerenciadorFinanceiro\\DataBase\\Gerenciador.cs",
+              "RelativeToolTip": "GerenciadorFinanceiro\\DataBase\\Gerenciador.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-16T01:03:32.454Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "CadastroReceitaDespesa.cs",
+              "DocumentMoniker": "C:\\Users\\vixct\\OneDrive\\\u00C1rea de Trabalho\\Estudos\\Programa\u00E7\u00E3o\\Trampos T.I - Pessoal\\GerenciadorFinanceiro\\GerenciadorFinanceiro\\Forms\\CadastroReceitaDespesa.cs",
+              "RelativeDocumentMoniker": "GerenciadorFinanceiro\\Forms\\CadastroReceitaDespesa.cs",
+              "ToolTip": "C:\\Users\\vixct\\OneDrive\\\u00C1rea de Trabalho\\Estudos\\Programa\u00E7\u00E3o\\Trampos T.I - Pessoal\\GerenciadorFinanceiro\\GerenciadorFinanceiro\\Forms\\CadastroReceitaDespesa.cs",
+              "RelativeToolTip": "GerenciadorFinanceiro\\Forms\\CadastroReceitaDespesa.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-27T23:50:57.908Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Dashboard.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\vixct\\OneDrive\\\u00C1rea de Trabalho\\Estudos\\Programa\u00E7\u00E3o\\Trampos T.I - Pessoal\\GerenciadorFinanceiro\\GerenciadorFinanceiro\\Forms\\Dashboard.Designer.cs",
+              "RelativeDocumentMoniker": "GerenciadorFinanceiro\\Forms\\Dashboard.Designer.cs",
+              "ToolTip": "C:\\Users\\vixct\\OneDrive\\\u00C1rea de Trabalho\\Estudos\\Programa\u00E7\u00E3o\\Trampos T.I - Pessoal\\GerenciadorFinanceiro\\GerenciadorFinanceiro\\Forms\\Dashboard.Designer.cs",
+              "RelativeToolTip": "GerenciadorFinanceiro\\Forms\\Dashboard.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-31T18:28:04.687Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "FrmMain.cs",
+              "DocumentMoniker": "C:\\Users\\vixct\\OneDrive\\\u00C1rea de Trabalho\\Estudos\\Programa\u00E7\u00E3o\\Trampos T.I - Pessoal\\GerenciadorFinanceiro\\GerenciadorFinanceiro\\Forms\\FrmMain.cs",
+              "RelativeDocumentMoniker": "GerenciadorFinanceiro\\Forms\\FrmMain.cs",
+              "ToolTip": "C:\\Users\\vixct\\OneDrive\\\u00C1rea de Trabalho\\Estudos\\Programa\u00E7\u00E3o\\Trampos T.I - Pessoal\\GerenciadorFinanceiro\\GerenciadorFinanceiro\\Forms\\FrmMain.cs",
+              "RelativeToolTip": "GerenciadorFinanceiro\\Forms\\FrmMain.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAADgvywAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-16T00:50:30.29Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "ConfigForm.cs",
+              "DocumentMoniker": "C:\\Users\\vixct\\OneDrive\\\u00C1rea de Trabalho\\Estudos\\Programa\u00E7\u00E3o\\Trampos T.I - Pessoal\\GerenciadorFinanceiro\\GerenciadorFinanceiro\\Forms\\ConfigForm.cs",
+              "RelativeDocumentMoniker": "GerenciadorFinanceiro\\Forms\\ConfigForm.cs",
+              "ToolTip": "C:\\Users\\vixct\\OneDrive\\\u00C1rea de Trabalho\\Estudos\\Programa\u00E7\u00E3o\\Trampos T.I - Pessoal\\GerenciadorFinanceiro\\GerenciadorFinanceiro\\Forms\\ConfigForm.cs",
+              "RelativeToolTip": "GerenciadorFinanceiro\\Forms\\ConfigForm.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T23:07:04.167Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "CadastroCategoria.cs",
+              "DocumentMoniker": "C:\\Users\\vixct\\OneDrive\\\u00C1rea de Trabalho\\Estudos\\Programa\u00E7\u00E3o\\Trampos T.I - Pessoal\\GerenciadorFinanceiro\\GerenciadorFinanceiro\\Forms\\CadastroCategoria.cs",
+              "RelativeDocumentMoniker": "GerenciadorFinanceiro\\Forms\\CadastroCategoria.cs",
+              "ToolTip": "C:\\Users\\vixct\\OneDrive\\\u00C1rea de Trabalho\\Estudos\\Programa\u00E7\u00E3o\\Trampos T.I - Pessoal\\GerenciadorFinanceiro\\GerenciadorFinanceiro\\Forms\\CadastroCategoria.cs",
+              "RelativeToolTip": "GerenciadorFinanceiro\\Forms\\CadastroCategoria.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-16T01:39:05.523Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "RelatoriosForm.cs",
+              "DocumentMoniker": "C:\\Users\\vixct\\OneDrive\\\u00C1rea de Trabalho\\Estudos\\Programa\u00E7\u00E3o\\Trampos T.I - Pessoal\\GerenciadorFinanceiro\\GerenciadorFinanceiro\\Forms\\RelatoriosForm.cs",
+              "RelativeDocumentMoniker": "GerenciadorFinanceiro\\Forms\\RelatoriosForm.cs",
+              "ToolTip": "C:\\Users\\vixct\\OneDrive\\\u00C1rea de Trabalho\\Estudos\\Programa\u00E7\u00E3o\\Trampos T.I - Pessoal\\GerenciadorFinanceiro\\GerenciadorFinanceiro\\Forms\\RelatoriosForm.cs",
+              "RelativeToolTip": "GerenciadorFinanceiro\\Forms\\RelatoriosForm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAwBEAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-02T00:54:05.886Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "CadastroCategoria.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\vixct\\OneDrive\\\u00C1rea de Trabalho\\Estudos\\Programa\u00E7\u00E3o\\Trampos T.I - Pessoal\\GerenciadorFinanceiro\\GerenciadorFinanceiro\\Forms\\CadastroCategoria.Designer.cs",
+              "RelativeDocumentMoniker": "GerenciadorFinanceiro\\Forms\\CadastroCategoria.Designer.cs",
+              "ToolTip": "C:\\Users\\vixct\\OneDrive\\\u00C1rea de Trabalho\\Estudos\\Programa\u00E7\u00E3o\\Trampos T.I - Pessoal\\GerenciadorFinanceiro\\GerenciadorFinanceiro\\Forms\\CadastroCategoria.Designer.cs",
+              "RelativeToolTip": "GerenciadorFinanceiro\\Forms\\CadastroCategoria.Designer.cs",
+              "ViewState": "AgIAAE4AAAAAAAAAAAApwGIAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-30T01:58:46.947Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "Connection.cs",
+              "DocumentMoniker": "C:\\Users\\vixct\\OneDrive\\\u00C1rea de Trabalho\\Estudos\\Programa\u00E7\u00E3o\\Trampos T.I - Pessoal\\GerenciadorFinanceiro\\GerenciadorFinanceiro\\DataBase\\References\\Connection.cs",
+              "RelativeDocumentMoniker": "GerenciadorFinanceiro\\DataBase\\References\\Connection.cs",
+              "ToolTip": "C:\\Users\\vixct\\OneDrive\\\u00C1rea de Trabalho\\Estudos\\Programa\u00E7\u00E3o\\Trampos T.I - Pessoal\\GerenciadorFinanceiro\\GerenciadorFinanceiro\\DataBase\\References\\Connection.cs",
+              "RelativeToolTip": "GerenciadorFinanceiro\\DataBase\\References\\Connection.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-16T01:50:58.213Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "FrmMain.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\vixct\\OneDrive\\\u00C1rea de Trabalho\\Estudos\\Programa\u00E7\u00E3o\\Trampos T.I - Pessoal\\GerenciadorFinanceiro\\GerenciadorFinanceiro\\Views\\FrmMain.cs",
+              "RelativeDocumentMoniker": "GerenciadorFinanceiro\\Views\\FrmMain.cs",
+              "ToolTip": "C:\\Users\\vixct\\OneDrive\\\u00C1rea de Trabalho\\Estudos\\Programa\u00E7\u00E3o\\Trampos T.I - Pessoal\\GerenciadorFinanceiro\\GerenciadorFinanceiro\\Views\\FrmMain.cs [Design]",
+              "RelativeToolTip": "GerenciadorFinanceiro\\Views\\FrmMain.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T22:40:40.342Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Dashboard.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\vixct\\OneDrive\\\u00C1rea de Trabalho\\Estudos\\Programa\u00E7\u00E3o\\Trampos T.I - Pessoal\\GerenciadorFinanceiro\\GerenciadorFinanceiro\\Views\\Dashboard.cs",
+              "RelativeDocumentMoniker": "GerenciadorFinanceiro\\Views\\Dashboard.cs",
+              "ToolTip": "C:\\Users\\vixct\\OneDrive\\\u00C1rea de Trabalho\\Estudos\\Programa\u00E7\u00E3o\\Trampos T.I - Pessoal\\GerenciadorFinanceiro\\GerenciadorFinanceiro\\Views\\Dashboard.cs [Design]",
+              "RelativeToolTip": "GerenciadorFinanceiro\\Views\\Dashboard.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T22:40:38.612Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "CadastroCategoria.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\vixct\\OneDrive\\\u00C1rea de Trabalho\\Estudos\\Programa\u00E7\u00E3o\\Trampos T.I - Pessoal\\GerenciadorFinanceiro\\GerenciadorFinanceiro\\Views\\CadastroCategoria.cs",
+              "RelativeDocumentMoniker": "GerenciadorFinanceiro\\Views\\CadastroCategoria.cs",
+              "ToolTip": "C:\\Users\\vixct\\OneDrive\\\u00C1rea de Trabalho\\Estudos\\Programa\u00E7\u00E3o\\Trampos T.I - Pessoal\\GerenciadorFinanceiro\\GerenciadorFinanceiro\\Views\\CadastroCategoria.cs [Design]",
+              "RelativeToolTip": "GerenciadorFinanceiro\\Views\\CadastroCategoria.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T22:40:32.3Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ConfigForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\vixct\\OneDrive\\\u00C1rea de Trabalho\\Estudos\\Programa\u00E7\u00E3o\\Trampos T.I - Pessoal\\GerenciadorFinanceiro\\GerenciadorFinanceiro\\Views\\ConfigForm.cs",
+              "RelativeDocumentMoniker": "GerenciadorFinanceiro\\Views\\ConfigForm.cs",
+              "ToolTip": "C:\\Users\\vixct\\OneDrive\\\u00C1rea de Trabalho\\Estudos\\Programa\u00E7\u00E3o\\Trampos T.I - Pessoal\\GerenciadorFinanceiro\\GerenciadorFinanceiro\\Views\\ConfigForm.cs [Design]",
+              "RelativeToolTip": "GerenciadorFinanceiro\\Views\\ConfigForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T22:40:29.162Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Dashboard.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\vixct\\OneDrive\\\u00C1rea de Trabalho\\Estudos\\Programa\u00E7\u00E3o\\Trampos T.I - Pessoal\\GerenciadorFinanceiro\\GerenciadorFinanceiro\\Forms\\Dashboard.cs",
+              "RelativeDocumentMoniker": "GerenciadorFinanceiro\\Forms\\Dashboard.cs",
+              "ToolTip": "C:\\Users\\vixct\\OneDrive\\\u00C1rea de Trabalho\\Estudos\\Programa\u00E7\u00E3o\\Trampos T.I - Pessoal\\GerenciadorFinanceiro\\GerenciadorFinanceiro\\Forms\\Dashboard.cs [Design]",
+              "RelativeToolTip": "GerenciadorFinanceiro\\Forms\\Dashboard.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-31T21:25:48.965Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "ConfigForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\vixct\\OneDrive\\\u00C1rea de Trabalho\\Estudos\\Programa\u00E7\u00E3o\\Trampos T.I - Pessoal\\GerenciadorFinanceiro\\GerenciadorFinanceiro\\Forms\\ConfigForm.cs",
+              "RelativeDocumentMoniker": "GerenciadorFinanceiro\\Forms\\ConfigForm.cs",
+              "ToolTip": "C:\\Users\\vixct\\OneDrive\\\u00C1rea de Trabalho\\Estudos\\Programa\u00E7\u00E3o\\Trampos T.I - Pessoal\\GerenciadorFinanceiro\\GerenciadorFinanceiro\\Forms\\ConfigForm.cs [Design]",
+              "RelativeToolTip": "GerenciadorFinanceiro\\Forms\\ConfigForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-30T02:23:37.609Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "CadastroCategoria.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\vixct\\OneDrive\\\u00C1rea de Trabalho\\Estudos\\Programa\u00E7\u00E3o\\Trampos T.I - Pessoal\\GerenciadorFinanceiro\\GerenciadorFinanceiro\\Forms\\CadastroCategoria.cs",
+              "RelativeDocumentMoniker": "GerenciadorFinanceiro\\Forms\\CadastroCategoria.cs",
+              "ToolTip": "C:\\Users\\vixct\\OneDrive\\\u00C1rea de Trabalho\\Estudos\\Programa\u00E7\u00E3o\\Trampos T.I - Pessoal\\GerenciadorFinanceiro\\GerenciadorFinanceiro\\Forms\\CadastroCategoria.cs [Design]",
+              "RelativeToolTip": "GerenciadorFinanceiro\\Forms\\CadastroCategoria.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-27T23:32:37.15Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\vixct\\OneDrive\\\u00C1rea de Trabalho\\Estudos\\Programa\u00E7\u00E3o\\Trampos T.I - Pessoal\\GerenciadorFinanceiro\\GerenciadorFinanceiro\\Program.cs",
+              "RelativeDocumentMoniker": "GerenciadorFinanceiro\\Program.cs",
+              "ToolTip": "C:\\Users\\vixct\\OneDrive\\\u00C1rea de Trabalho\\Estudos\\Programa\u00E7\u00E3o\\Trampos T.I - Pessoal\\GerenciadorFinanceiro\\GerenciadorFinanceiro\\Program.cs",
+              "RelativeToolTip": "GerenciadorFinanceiro\\Program.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABAAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-16T00:54:00.595Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
